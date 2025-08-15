@@ -1,0 +1,23 @@
+import UIKit
+
+var actors = ["Natalie Portman", "Rachel McAdams", "Jessica Alba", "Emma Watson"]
+print(actors[0])
+print(actors[3])
+print(actors[1])
+print(actors.count)
+ actors[3] = "Jennifer Lawrence"
+print(actors)
+actors.append("Audrey Hepburn")
+print(actors)
+actors.append("Angelina Jolie")
+print(actors)
+actors.remove(at:3)
+print(actors)
+for greet in actors {
+    print("Hello, \(greet)")
+}
+
+var swift = ["interpolation", "constants", "conditionals", "arrays"]
+for learn in swift {
+    print("I learned \(learn) at KWK." )
+}
